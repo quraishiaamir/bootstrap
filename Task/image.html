@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap Image Gallery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <style>
+    .rounded-img {
+      border-radius: 20px;
+      cursor: pointer;
+      max-height: 350px;
+    }
+
+    .rounded-img:hover {
+      transform: scale(1.05);
+    }
+
+    .gallery-bg {
+      background-image: url('/images/jungle.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-position: center;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container-fluid min-vh-100 d-flex flex-column gallery-bg">
+
+    <h2 class="text-center text-danger mt-5" style="font-size: 70px; text-decoration: underline;">
+      My Image Gallery
+    </h2>
+
+    <div class="flex-grow-1"></div>
+
+    <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-4 mb-5 px-3">
+      <a href="/Task/elephant.html">
+        <img src="/images/Elephant.avif" class="img-fluid rounded-img" alt="Elephant">
+      </a>
+      <a href="/Task/Giraffe.html">
+        <img src="/images/giraff.avif" class="img-fluid rounded-img" alt="Giraffe">
+      </a>
+      <a href="/Task/tiger.html">
+        <img src="/images/tiger.avif" class="img-fluid rounded-img" alt="Tiger">
+      </a>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+
+</html>

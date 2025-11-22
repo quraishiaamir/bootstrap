@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap Image Gallery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <style>
+    body {
+      background: url("/images/jungle.jpg") no-repeat center center fixed;
+      background-size: cover;
+    }
+    h2{
+      font-size: 70px;
+      font-weight: 500;
+      text-decoration: underline;
+      text-align: center;
+    }
+    
+      
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container py-5">
+    <h2>My Image Gallery</h2>
+    
+
+    <div class="row g-5">
+      <!-- Image 1 -->
+      <div class="col-sm-5 col-md-3 col-lg-2;display:flex">
+        <!-- <div class="card shadow-sm"> -->
+          <img src="/images/Elephant.avif" class="img-fluid" alt="Elephant">
+        </div>
+      </div>
+
+      <!-- Image 2 -->
+      <div class="col-sm-5 col-md-3 col-lg-2;display:flex">
+        <!-- <div class="card shadow-sm"> -->
+          <img src="/images/giraff.avif" class="card-img-top" alt="Giraff">
+        </div>
+      </div>
+
+      <!-- Image 3 -->
+      <div class="col-sm-5 col-md-3 col-lg-2 display:flex">
+        <!-- <div class="card shadow-sm"> -->
+          <img src="/images/tiger.avif" class="card-img-top" alt="tiger">
+        </div>
+      </div>
+    </div> 
+  </div>
+
+</body>
+
+</html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Elephant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+      body {
+        background: url("/images/elephant2.jpg") no-repeat center center fixed;
+        background-size: cover;
+        text-align: center;
+        color: white;
+        padding: 20px;
+      }
+      h2 {
+        font-size: 3rem;
+        font-weight: bold;
+        margin-top: 20px;
+      }
+      p {
+        font-size: 1.2rem;
+        max-width: 600px;
+        margin: 10px auto;
+      }
+      .round-img {
+        width: 250px;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 50%;
+        cursor: pointer;
+        margin: 20px ;
+        transition: transform 0.3s;
+      }
+      .round-img:hover {
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+  <body>
+    
+    <!-- Title -->
+    <h2>ELEPHANT</h2>
+    
+    <!-- Paragraph -->
+    <p>
+      Elephants are the world’s largest land animals, famous for their intelligence,
+      strong memory, and social bonds. They play a vital role in ecosystems by shaping
+      their habitats and spreading seeds. 
+    </p>
+    <a href="https://en.wikipedia.org/wiki/Elephant" target="_blank" class="btn btn-light btn-sm">
+      Read more on Wikipedia
+    </a>
+
+    <!-- Image (rounded, opens modal) -->
+    <div class="d-flex justify-content-center">
+      <img src="/images/elephant3.jfif" alt="Elephant" 
+           class="round-img" data-bs-toggle="modal" data-bs-target="#imageModal">
+    </div>
+
+    <!-- Bootstrap Modal for Fullscreen Image -->
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-fullscreen">
+        <div class="modal-content bg-dark">
+          <div class="modal-header border-0">
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body d-flex justify-content-center align-items-center">
+            <img src="/images/elephant3.jfif" class="img-fluid rounded" alt="Elephant Fullscreen">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
